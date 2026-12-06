@@ -6,10 +6,10 @@ type Post = {
 };
 
 // 編集中の投稿データを表す型
-type Editing = Partial<Post>;
+type EditingPost = Partial<Post>;
 
 // 一覧表示用の投稿データを表す型
-type ViewData = Pick<Post, "id" | "title">;
+type PostListItem = Pick<Post, "id" | "title">;
 
 // 公開済みの投稿データを表す型
-type Published = Readonly<Post>;
+type PublishedPost = Readonly<Post>;
